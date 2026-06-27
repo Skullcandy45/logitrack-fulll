@@ -1,0 +1,15 @@
+{
+  "name": "logitrack-full",
+  "version": "1.0.0",
+  "description": "React + Redux Toolkit frontend · Node/Express + MongoDB backend · JWT auth",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
